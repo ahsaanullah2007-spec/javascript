@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    var marks = new Array(5);
+var sum = 0;
+
+// user se 5 subjects ke marks lena
+for (var i = 0; i < marks.length; i++) {
+    marks[i] = parseFloat(prompt("Enter marks for subject " + (i + 1)));
+    sum += marks[i];
+}
+
+// average calculate
+var average = sum / marks.length;
+
+alert('Average of Marks: ' + average);
+   </script> 
+</body>
+</html>

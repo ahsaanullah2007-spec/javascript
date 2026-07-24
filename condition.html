@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Grade Calculator</title>
+</head>
+<body>
+  <p id="result"></p>
+
+  <script>
+    // Pehle alert show hoga
+    let percentage = prompt("Enter your percentage:");
+
+    let grade = "";
+
+    if (percentage >= 90) {
+      alert("A++ Grade");
+      grade = "A++";
+    } else if (percentage >= 80) {
+      grade = "A+";
+    } else if (percentage >= 60) {
+      grade = "B";
+    } else if (percentage >= 40) {
+      grade = "C";
+    } else {
+      grade = "Fail";
+    }
+
+    document.getElementById("result").innerText = "Your Grade: " + grade;
+  </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Flags</title>
+</head>
+
+<body>
+
+<select id="con" onchange="showFlag()">
+    <option value="">Select Country</option>
+    <option value="pakistan">Pakistan</option>
+    <option value="iran">Iran</option>
+    <option value="palestine">Palestine</option>
+    <option value="portugal">Portugal</option>
+</select>
+
+<br><br>
+
+<img id="img-1" height="200" width="300">
+
+<script>
+function showFlag() {
+    var country = document.getElementById("con").value;
+
+    var flags = {
+        pakistan: "https://flagcdn.com/w320/pk.png",
+        iran: "https://flagcdn.com/w320/ir.png",
+        palestine: "https://flagcdn.com/w320/ps.png",
+        portugal: "https://flagcdn.com/w320/pt.png"
+    };
+
+    if(flags[country]){
+        document.getElementById("img-1").src = flags[country];
+    } else {
+        document.getElementById("img-1").src = "";
+    }
+}
+</script>
+
+</body>
+</html>
